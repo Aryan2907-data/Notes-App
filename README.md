@@ -5,7 +5,6 @@ A simple and responsive Notes Application built using React and Vite. This appli
 ## 🚀 Features
 
 * ➕ Add new notes
-* 📝 Edit existing notes
 * 🗑️ Delete notes
 * 📱 Responsive user interface
 * ⚡ Fast performance with Vite
