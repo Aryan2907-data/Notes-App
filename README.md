@@ -1,16 +1,93 @@
-# React + Vite
+# 📝 Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Notes Application built using React and Vite. This application allows users to create, manage, and organize their daily notes through a clean and user-friendly interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* ➕ Add new notes
+* 📝 Edit existing notes
+* 🗑️ Delete notes
+* 📱 Responsive user interface
+* ⚡ Fast performance with Vite
+* 🎨 Clean and modern design
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+Notes-App/
+│
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+1. Clone the repository
+
+```bash
+git clone <your-repository-link>
+```
+
+2. Navigate to the project folder
+
+```bash
+cd Notes-App
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will start running on your local machine.
+
+## 🎯 Learning Outcomes
+
+Through this project, I practiced:
+
+* Building components using React
+* Managing UI with React state
+* Handling user interactions
+* Organizing a React project structure
+* Using Git and GitHub for version control
+
+## 📌 Future Improvements
+
+* Add local storage support
+* Add categories/tags for notes
+* Implement search and filter functionality
+* Add authentication with a backend
+
+## 👨‍💻 Author
+
+**Aryan Shukla**
+
+MCA Student | Aspiring Full Stack Developer
+
+GitHub: https://github.com/Aryan2907-data
