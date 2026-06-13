@@ -1,8 +1,6 @@
 import React, { useState } from 'react'
 import { X } from 'lucide-react';
 
-
-
 const App = () => {
   const [title, setTitle] = useState('')
   const [details, setDetails] = useState('')
@@ -52,9 +50,9 @@ const App = () => {
       </form>
       <div className=' lg:border-l-2 lg:w-1/2 flex-wrap p-10'>
         <h1 className='text-4xl font-bold '>Recent Notes</h1>
-        <div className='flex flex-wrap items-start justify-start gap-5 mt-5 h-[90%] overflow-auto'>
+        <div className='flex flex-wrap items-start justify-start gap-5 mt-5 h-[90%] overflow-y-auto pr-2'>
           {task.map(function (elem, idx) {
-            return <div key={idx} className=" flex justify-between flex-col items-start relative h-52 w-40 rounded-xl text-black bg-cover  px-4 pt-9 pb-4 bg-[url('https://i.pinimg.com/1200x/c3/9e/65/c39e65e715d9e0f772e663ecae31d430.jpg')]">
+            return <div key={idx} className=" flex overflow-auto justify-between flex-col items-start relative h-52 w-45 rounded-xl text-black bg-cover  px-4 pt-9 pb-4 bg-[url('https://i.pinimg.com/1200x/c3/9e/65/c39e65e715d9e0f772e663ecae31d430.jpg')]">
               <div>
                 <h3 className='leading-tight text-xl font-bold'>{elem.title}</h3>
                 <p className='mt-4 leading-tight font-medium text-gray-500'>{elem.details}</p>
